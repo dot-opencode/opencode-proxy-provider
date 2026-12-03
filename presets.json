@@ -93,6 +93,24 @@
         ],
         "skills": [],
         "mcps": []
+      },
+      "council": {
+        "model": [
+          {
+            "id": "cpa-gui/gpt-6.2-astra",
+            "variant": "xhigh"
+          },
+          {
+            "id": "cpa-gui/claude-fable-5-2",
+            "variant": "high"
+          },
+          {
+            "id": "cpa-gui/claude-opus-5-5",
+            "variant": "high"
+          }
+        ],
+        "skills": [],
+        "mcps": []
       }
     },
     "claude": {
@@ -188,6 +206,24 @@
         "mcps": [
           "aseprite-ai-artist"
         ]
+      },
+      "council": {
+        "model": [
+          {
+            "id": "cpa-gui/claude-fable-5-2",
+            "variant": "high"
+          },
+          {
+            "id": "cpa-gui/gpt-6.2-astra",
+            "variant": "xhigh"
+          },
+          {
+            "id": "cpa-gui/claude-opus-5-5",
+            "variant": "high"
+          }
+        ],
+        "skills": [],
+        "mcps": []
       }
     },
     "mixed": {
@@ -271,6 +307,24 @@
           {
             "id": "cpa-gui/claude-sonnet-5-5",
             "variant": "medium"
+          }
+        ],
+        "skills": [],
+        "mcps": []
+      },
+      "council": {
+        "model": [
+          {
+            "id": "cpa-gui/gpt-6.2-astra",
+            "variant": "xhigh"
+          },
+          {
+            "id": "cpa-gui/claude-fable-5-2",
+            "variant": "high"
+          },
+          {
+            "id": "cpa-gui/claude-opus-5-5",
+            "variant": "high"
           }
         ],
         "skills": [],
@@ -366,6 +420,24 @@
           {
             "id": "cpa-gui/claude-sonnet-5-5",
             "variant": "medium"
+          }
+        ],
+        "skills": [],
+        "mcps": []
+      },
+      "council": {
+        "model": [
+          {
+            "id": "cpa-gui/gpt-6.2-astra",
+            "variant": "xhigh"
+          },
+          {
+            "id": "cpa-gui/claude-fable-5-2",
+            "variant": "high"
+          },
+          {
+            "id": "cpa-gui/claude-opus-5-5",
+            "variant": "high"
           }
         ],
         "skills": [],
