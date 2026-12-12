@@ -23,7 +23,7 @@
       "oracle": {
         "model": [
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {
@@ -65,7 +65,7 @@
       "designer": {
         "model": [
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {
@@ -97,7 +97,7 @@
       "council": {
         "model": [
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {
@@ -140,7 +140,7 @@
             "variant": "high"
           },
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {
@@ -182,7 +182,7 @@
             "variant": "medium"
           },
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           }
         ],
@@ -214,7 +214,7 @@
             "variant": "high"
           },
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {
@@ -249,7 +249,7 @@
       "oracle": {
         "model": [
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {
@@ -291,7 +291,7 @@
             "variant": "medium"
           },
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           }
         ],
@@ -315,7 +315,7 @@
       "council": {
         "model": [
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {
@@ -354,7 +354,7 @@
       "oracle": {
         "model": [
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {
@@ -396,7 +396,7 @@
       "designer": {
         "model": [
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {
@@ -428,7 +428,7 @@
       "council": {
         "model": [
           {
-            "id": "cpa-gui/gpt-6.2-astra",
+            "id": "cpa-gui/gpt-6.3-astra",
             "variant": "xhigh"
           },
           {

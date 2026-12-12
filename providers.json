@@ -209,13 +209,14 @@
             }
           ]
         },
-        "gpt-6.2-astra": {
-          "name": "GPT-6.2 Astra",
+        "gpt-6.3-astra": {
+          "name": "GPT-6.3 Astra",
           "capabilities": {
             "tools": true,
             "input": [
               "text",
               "image",
+              "audio",
               "pdf"
             ],
             "output": [
