@@ -444,5 +444,35 @@
         "mcps": []
       }
     }
+  },
+  "council": {
+    "presets": {
+      "default": {
+        "gpt": {
+          "model": [
+            {
+              "id": "cpa-gui/gpt-6.3-astra",
+              "variant": "xhigh"
+            },
+            {
+              "id": "cpa-gui/gpt-6.2-sol",
+              "variant": "xhigh"
+            }
+          ]
+        },
+        "fable": {
+          "model": [
+            {
+              "id": "cpa-gui/claude-fable-5-2",
+              "variant": "high"
+            },
+            {
+              "id": "cpa-gui/claude-opus-5-5",
+              "variant": "high"
+            }
+          ]
+        }
+      }
+    }
   }
 }
