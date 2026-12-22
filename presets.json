@@ -8,7 +8,7 @@
             "variant": "xhigh"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "medium"
           }
         ],
@@ -31,7 +31,7 @@
             "variant": "high"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "high"
           }
         ],
@@ -51,7 +51,7 @@
             "variant": "medium"
           },
           {
-            "id": "cpa-gui/claude-sonnet-5-5",
+            "id": "cpa-gui/claude-sonnet-5-6",
             "variant": "medium"
           }
         ],
@@ -73,7 +73,7 @@
             "variant": "medium"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "medium"
           }
         ],
@@ -87,7 +87,7 @@
             "variant": "xhigh"
           },
           {
-            "id": "cpa-gui/claude-sonnet-5-5",
+            "id": "cpa-gui/claude-sonnet-5-6",
             "variant": "medium"
           }
         ],
@@ -105,7 +105,7 @@
             "variant": "high"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "high"
           }
         ],
@@ -117,7 +117,7 @@
       "orchestrator": {
         "model": [
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "medium"
           },
           {
@@ -144,7 +144,7 @@
             "variant": "xhigh"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "high"
           }
         ],
@@ -160,7 +160,7 @@
             "variant": "medium"
           },
           {
-            "id": "cpa-gui/claude-sonnet-5-5",
+            "id": "cpa-gui/claude-sonnet-5-6",
             "variant": "medium"
           },
           {
@@ -178,7 +178,7 @@
       "designer": {
         "model": [
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "medium"
           },
           {
@@ -194,7 +194,7 @@
       "fixer": {
         "model": [
           {
-            "id": "cpa-gui/claude-sonnet-5-5",
+            "id": "cpa-gui/claude-sonnet-5-6",
             "variant": "medium"
           },
           {
@@ -218,7 +218,7 @@
             "variant": "xhigh"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "high"
           }
         ],
@@ -230,7 +230,7 @@
       "orchestrator": {
         "model": [
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "medium"
           },
           {
@@ -257,7 +257,7 @@
             "variant": "high"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "high"
           }
         ],
@@ -287,7 +287,7 @@
       "designer": {
         "model": [
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "medium"
           },
           {
@@ -305,7 +305,7 @@
             "variant": "xhigh"
           },
           {
-            "id": "cpa-gui/claude-sonnet-5-5",
+            "id": "cpa-gui/claude-sonnet-5-6",
             "variant": "medium"
           }
         ],
@@ -323,7 +323,7 @@
             "variant": "high"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "high"
           }
         ],
@@ -335,7 +335,7 @@
       "orchestrator": {
         "model": [
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "medium"
           },
           {
@@ -362,7 +362,7 @@
             "variant": "high"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "high"
           }
         ],
@@ -382,7 +382,7 @@
             "variant": "medium"
           },
           {
-            "id": "cpa-gui/claude-sonnet-5-5",
+            "id": "cpa-gui/claude-sonnet-5-6",
             "variant": "medium"
           }
         ],
@@ -404,7 +404,7 @@
             "variant": "medium"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "medium"
           }
         ],
@@ -418,7 +418,7 @@
             "variant": "xhigh"
           },
           {
-            "id": "cpa-gui/claude-sonnet-5-5",
+            "id": "cpa-gui/claude-sonnet-5-6",
             "variant": "medium"
           }
         ],
@@ -436,7 +436,7 @@
             "variant": "high"
           },
           {
-            "id": "cpa-gui/claude-opus-5-5",
+            "id": "cpa-gui/claude-opus-5-6",
             "variant": "high"
           }
         ],
@@ -467,7 +467,7 @@
               "variant": "high"
             },
             {
-              "id": "cpa-gui/claude-opus-5-5",
+              "id": "cpa-gui/claude-opus-5-6",
               "variant": "high"
             }
           ]
